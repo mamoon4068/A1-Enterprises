@@ -1,16 +1,15 @@
 
-import { useEffect, useRef } from "react";
-import { ReactLenis } from "lenis/react";
+import { useEffect } from "react";
+import { ReactLenis, useLenis } from "lenis/react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 gsap.registerPlugin(ScrollTrigger);
 
-export default function SmoothScroll({ children }) {
-  const lenisRef = useRef(null);
+function ScrollTriggerSync() {
+  const lenis = useLenis();
 
   useEffect(() => {
-    const lenis = lenisRef.current?.lenis;
     if (!lenis) return;
 
     // Keep GSAP animations synchronized
@@ -28,12 +27,16 @@ export default function SmoothScroll({ children }) {
       lenis.off("scroll", ScrollTrigger.update);
       gsap.ticker.remove(update);
     };
-  }, []);
+  }, [lenis]);
+
+  return null;
+}
+
+export default function SmoothScroll({ children }) {
 
   return (
     <ReactLenis
       root
-      ref={lenisRef}
       options={{
         autoRaf: false,
         smoothWheel: true,
@@ -43,6 +46,7 @@ export default function SmoothScroll({ children }) {
         },
       }}
     >
+      <ScrollTriggerSync />
       {children}
     </ReactLenis>
   );
