@@ -15,7 +15,6 @@ import {
   ShieldCheck,
   Wrench,
 } from "lucide-react";
-import logoA1 from "../assets/A1 Enterprises Appliance Services Logo.png";
 import { contactHeroImage } from "../cloudinaryImages";
 
 gsap.registerPlugin(ScrollTrigger);
