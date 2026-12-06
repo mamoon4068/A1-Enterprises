@@ -2,7 +2,7 @@ import { ENQUIRY_API_URL } from "../enquiryApi";
 import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import chimneyRepairImage from "../assets/chimni-repair.jpg";
+import { chimneyRepairImage } from "../cloudinaryImages";
 
 import {
   ArrowRight,

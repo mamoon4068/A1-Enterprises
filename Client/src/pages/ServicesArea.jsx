@@ -3,7 +3,7 @@ import { useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import serviceAreaHeroImage from "../assets/A1 Enterprises Neighborhood Service Coverage.png";
+import { serviceAreaHeroImage } from "../cloudinaryImages";
 
 import {
   ArrowRight,

@@ -16,7 +16,7 @@ import {
   Wrench,
 } from "lucide-react";
 import logoA1 from "../assets/A1 Enterprises Appliance Services Logo.png";
-import contactHeroImage from "../assets/Friendly Home Appliance Service Pro.png";
+import { contactHeroImage } from "../cloudinaryImages";
 
 gsap.registerPlugin(ScrollTrigger);
 

@@ -33,33 +33,12 @@ gsap.registerPlugin(ScrollTrigger);
 // SERVICE IMAGES
 // ======================================
 
-import logoA1 from "../assets/A1 Enterprises Appliance Services Logo.png";
-import aboutImage from "../assets/About-logo- design.png";
-import acInstallationImage from "../assets/Ac installation & reparing.jpg";
-import roRepairImage from "../assets/RO-reparing.webp";
-import microwaveRepairImage from "../assets/Microwave-Repair.png";
-import dishwasherRepairImage from "../assets/diswater-reparing.jpg";
-import chimneyRepairImage from "../assets/chimni-repair.jpg";
+import { logoA1, aboutImage, acInstallationImage, roRepairImage, microwaveRepairImage, dishwasherRepairImage, chimneyRepairImage, lgLogoImage, samsungLogoImage, whirlpoolLogoImage, ifbLogoImage, godrejLogoImage, blueStarLogoImage, voltasLogoImage, haierLogoImage, washingMachineHome, boschLogoImage, daikinLogoImage, lloydLogoImage, oGeneralLogoImage, siemensLogoImage, panasonicLogoImage } from "../cloudinaryImages";
 
 // ======================================
 // BRAND LOGOS
 // ======================================
 
-import lgLogoImage from "../assets/lg-logo-image.png";
-import samsungLogoImage from "../assets/samsung-logo.avif";
-import whirlpoolLogoImage from "../assets/whirlpool-logo-png.png";
-import ifbLogoImage from "../assets/IFB-logo.png";
-import godrejLogoImage from "../assets/godrej-logo-png.png";
-import blueStarLogoImage from "../assets/blue-star-limited-logo.png";
-import voltasLogoImage from "../assets/voltas-logo.jpg";
-import haierLogoImage from "../assets/Haier-Logo.wine.svg";
-import washingMachineHome from "../assets/washing-machine-home.webp";
-import boschLogoImage from "../assets/Bosch-Logo-ac-comapy.png";
-import daikinLogoImage from "../assets/Daikin-Logo.jpg";
-import lloydLogoImage from "../assets/lloyd-2-logo-company.jpg";
-import oGeneralLogoImage from "../assets/O-general-AC-comapy.avif";
-import siemensLogoImage from "../assets/Siemens-Logo.wine-ac-copany.png";
-import panasonicLogoImage from "../assets/Panasonic-logo.jpg";
 // Add testimonials
 import Testimonials from "./Testimonials.jsx";
 import ServiceArea from "./ServiceArea.jsx";

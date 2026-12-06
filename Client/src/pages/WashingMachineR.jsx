@@ -2,7 +2,7 @@ import { ENQUIRY_API_URL } from "../enquiryApi";
 import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import washingMachineImage from "../assets/washing-Machine-hero.avif";
+import { washingMachineImage } from "../cloudinaryImages";
 
 import {
   ArrowRight,

@@ -19,12 +19,8 @@ import {
 } from "lucide-react";
 
 // Keep your existing About Us image
-import aboutImage from "../assets/About-logo- design.png";
+import { aboutImage, technicianImage, OurValuesLastPic, Image6, Image5 } from "../cloudinaryImages";
 // Place the supplied cropped photo in src/assets/
-import technicianImage from "../assets/why-choose-technician.jpg";
-import OurValuesLastPic from "../assets/our-values-last-pic.webp"
-import Image6 from "../assets/images-6.jpg";
-import Image5 from "../assets/images-5.jpg";
 
 
 gsap.registerPlugin(ScrollTrigger);

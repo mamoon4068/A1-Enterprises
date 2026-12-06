@@ -417,7 +417,7 @@ import React, { useEffect, useRef, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { Menu, X, ArrowUpRight } from "lucide-react";
 
-import logoA1 from "../assets/A1 Enterprises Appliance Services Logo.png";
+import { logoA1 } from "../cloudinaryImages";
 import ServicesDropdown from "./ServicesDropdown";
 
 // =====================================

@@ -2,7 +2,7 @@ import { ENQUIRY_API_URL } from "../enquiryApi";
 import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import microwaveRepairImage from "../assets/Microwave-Repair.png";
+import { microwaveRepairImage } from "../cloudinaryImages";
 
 import {
   ArrowRight,

@@ -1,6 +1,6 @@
 
 import { useState } from "react";
-import logoA1 from "../assets/A1 Enterprises Appliance Services Logo.png";
+import { logoA1 } from "../cloudinaryImages";
 
 import {
   Mail,
