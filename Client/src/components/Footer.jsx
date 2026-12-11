@@ -406,7 +406,7 @@ Thank you.`
 
             <p>
               Designed by{" "}
-              <a href="https://portfolio-one-delta-seven.vercel.app/" className="font-semibold text-white">
+              <a  className="font-semibold text-white">
                 mamoon_dev
               </a>
             </p>
