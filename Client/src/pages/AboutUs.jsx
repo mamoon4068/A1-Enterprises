@@ -1,3 +1,4 @@
+import SEO from "../components/SEO";
 
 import { useEffect, useLayoutEffect, useRef } from "react";
 import gsap from "gsap";
@@ -273,6 +274,11 @@ export default function AboutUs({ phone = "" }) {
 
   return (
     <main ref={pageRef} className="overflow-hidden bg-[#F3F8FA] text-[#103E4B]">
+      <SEO
+        title="About A1 Enterprises in Pune & PCMC"
+        description="Learn about our team and our home appliance repair and installation services across Pune and PCMC."
+        path="/about"
+      />
       {/* SECTION 1: EXISTING ABOUT INTRO */}
       <section id="about" className="px-4 py-8 sm:px-6 sm:py-11 lg:px-12">
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-16">

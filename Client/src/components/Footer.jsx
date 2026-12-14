@@ -222,10 +222,10 @@ Thank you.`
       <div className="bg-[#103E4B] text-white">
         <div className="mx-auto max-w-7xl px-5 pt-10 pb-8 sm:px-8">
 
-          <div className="grid grid-cols-1 gap-9 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
+          <div className="grid grid-cols-2 gap-9 lg:grid-cols-4 lg:gap-8">
 
             {/* COMPANY DETAILS */}
-            <div>
+            <div className="col-span-2 lg:col-span-1">
               <a
                 href="/"
                 className="flex items-center gap-3"
@@ -317,7 +317,7 @@ Thank you.`
             </div>
 
             {/* GET IN TOUCH */}
-            <div>
+            <div className="col-span-2 lg:col-span-1">
               <h3 className="mb-5 text-lg font-bold">
                 Get in Touch
               </h3>

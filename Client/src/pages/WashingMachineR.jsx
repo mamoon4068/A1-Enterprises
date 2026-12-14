@@ -1,3 +1,4 @@
+import SEO from "../components/SEO";
 import { ENQUIRY_API_URL } from "../enquiryApi";
 import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
@@ -331,6 +332,11 @@ export default function WashingMachineRepair() {
 
   return (
     <main ref={pageRef} className="overflow-hidden bg-[#F3F8FA] text-[#103E4B]">
+      <SEO
+        title="Washing Machine Repair in Pune & PCMC | A1 Enterprises"
+        description="Book washing machine repair for leaks, drainage issues or spin cycle problems across Pune and PCMC."
+        path="/services/washing-machine-repair"
+      />
       {/* =============== 1. HERO SECTION =============== */}
       <section className="relative isolate flex min-h-130 items-center overflow-hidden bg-[#103E4B] px-4 py-20 text-white sm:min-h-142.5 sm:px-6 lg:px-12">
         <div

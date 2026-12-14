@@ -1,3 +1,4 @@
+import SEO from "../components/SEO";
 
 import { useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
@@ -170,6 +171,11 @@ export default function ServiceArea() {
       ref={pageRef}
       className="overflow-hidden bg-[#F3F8FA] text-[#103E4B]"
     >
+      <SEO
+        title="Appliance Repair Service Areas in Pune & PCMC | A1 Enterprises"
+        description="Explore the neighbourhoods where A1 Enterprises offers appliance repair across Pune and PCMC."
+        path="/servicesarea"
+      />
 
       {/* SECTION 1 - HERO */}
       <section

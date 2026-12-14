@@ -1,3 +1,4 @@
+import SEO from "../components/SEO";
 import { ENQUIRY_API_URL } from "../enquiryApi";
 import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
@@ -265,6 +266,11 @@ export default function ContactUs() {
 
   return (
     <main ref={pageRef} className="overflow-x-clip bg-[#F3F8FA] text-[#103E4B]">
+      <SEO
+        title="Contact A1 Enterprises in Pune & PCMC"
+        description="Call or email A1 Enterprises to book home appliance repair across Pune and PCMC."
+        path="/contact"
+      />
       {/* ===================================================
           SECTION 1: CONTACT HERO
       =================================================== */}

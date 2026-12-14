@@ -1,3 +1,4 @@
+import SEO from "../components/SEO";
 
 import {
   useEffect,
@@ -374,6 +375,11 @@ export default function Home() {
       ref={pageRef}
       className="w-full overflow-hidden bg-[#F3F8FA] text-[#103E4B]"
     >
+      <SEO
+        title="Home Appliance Repair in Pune & PCMC | A1 Enterprises"
+        description="Professional AC, washing machine, refrigerator and home appliance repair services in Pune and Pimpri-Chinchwad."
+        path="/"
+      />
 
       {/* =====================================
           SECTION 1 - HERO SLIDER
