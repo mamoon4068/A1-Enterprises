@@ -405,7 +405,7 @@ Thank you.`
             </p>
 
             <p>
-              Designed by{" "}
+              Designed & Developed  by{" "}
               <a  className="font-semibold text-white">
                 mamoon_dev
               </a>
