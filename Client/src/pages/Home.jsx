@@ -422,11 +422,11 @@ export default function Home() {
                   {activeSlide.description}
                 </p>
 
-                <div className="mt-8 flex flex-wrap items-center gap-4">
+                <div className="mt-8 flex flex-nowrap items-center gap-3 lg:flex-wrap lg:gap-4">
 
                   <a
                     href={phoneLink}
-                    className="inline-flex items-center gap-2 rounded-lg bg-white px-6 py-3.5 text-sm font-semibold text-[#103E4B] hover:bg-[#EAF4F6]"
+                    className="inline-flex items-center gap-2 whitespace-nowrap rounded-lg bg-white px-3 py-3 text-xs font-semibold text-[#103E4B] hover:bg-[#EAF4F6] sm:px-4 sm:text-sm lg:px-6 lg:py-3.5"
                   >
                     Book Services
                     <ArrowRight size={18} />
@@ -434,7 +434,7 @@ export default function Home() {
 
                   <a
                     href="#about"
-                    className="inline-flex items-center justify-center rounded-lg border border-white/60 px-6 py-3.5 text-sm font-semibold text-white hover:bg-white/15"
+                    className="inline-flex items-center justify-center whitespace-nowrap rounded-lg border border-white/60 px-3 py-3 text-xs font-semibold text-white hover:bg-white/15 sm:px-4 sm:text-sm lg:px-6 lg:py-3.5"
                   >
                     Learn More
                   </a>
