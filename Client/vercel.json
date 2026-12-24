@@ -1,6 +1,13 @@
 {
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/services/microwaveRepair",
+      "destination": "/services/microwave-repair",
+      "permanent": true
+    }
+  ],
   "rewrites": [
-    { "source": "/api/enquiries", "destination": "https://a1-enterprises.onrender.com/api/enquiries" },
-    { "source": "/(.*)", "destination": "/index.html" }
+    { "source": "/api/enquiries", "destination": "https://a1-enterprises.onrender.com/api/enquiries" }
   ]
 }

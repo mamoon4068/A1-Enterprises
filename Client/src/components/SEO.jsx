@@ -24,6 +24,8 @@ const SEO = ({ title, description, path = "/" }) => {
     setMeta("property", "og:title", title);
     setMeta("property", "og:description", description);
     setMeta("property", "og:url", url);
+    setMeta("name", "twitter:title", title);
+    setMeta("name", "twitter:description", description);
 
     let canonical = document.head.querySelector(
       'link[rel="canonical"]'

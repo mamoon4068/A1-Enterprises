@@ -3,6 +3,7 @@ import { Navigate, Route, Routes, useLocation } from "react-router-dom"
 import UpperAnima from './components/TopAnnounceMent'
 import Navbar from './components/Navbar'
 import Home from './pages/Home'
+import Services from './pages/Services'
 import Footer from './components/Footer'
 import AboutUs from './pages/AboutUs'
 import WashingMachineRepair from './pages/WashingMachineR'
@@ -31,6 +32,7 @@ const App = () => {
       <Navbar />
       <Routes>
         <Route path="*" element={<Home />} />
+        <Route path="/services" element={<Services />} />
         <Route path="/about" element={<AboutUs />} />
         <Route path="/services/washing-machine-repair" element={<WashingMachineRepair />} />
         <Route path="/services/microwave-repair" element={<MicrowaveRepair />} />

@@ -377,7 +377,7 @@ export default function Home() {
     >
       <SEO
         title="Home Appliance Repair in Pune & PCMC | A1 Enterprises"
-        description="Professional AC, washing machine, refrigerator and home appliance repair services in Pune and Pimpri-Chinchwad."
+        description="Professional home appliance repair, installation and maintenance across Pune and PCMC, including AC, refrigerator, washing machine, microwave, dishwasher, dryer, RO and kitchen chimney service."
         path="/"
       />
 
