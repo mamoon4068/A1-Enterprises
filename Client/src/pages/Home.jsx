@@ -415,7 +415,14 @@ export default function Home() {
                 </span>
 
                 <h1 data-home-heading="true" className="max-w-2xl text-4xl leading-[1.15] font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
-                  {activeSlide.title}
+                  {activeSlide.title.split(" ").map((word, index, words) => (
+                    <span
+                      key={`${activeSlide.id}-${index}`}
+                      className={index === words.length - 1 ? "text-[white]" : undefined}
+                    >
+                      {word}{index < words.length - 1 ? " " : ""}
+                    </span>
+                  ))}
                 </h1>
 
                 <p data-home-paragraph="true" className="mt-6 max-w-xl text-sm leading-7 text-white/90 sm:text-base sm:leading-8">
